@@ -1,7 +1,7 @@
 {
     "class": "one.me.sdk.prefs.PmsKey",
     "powered_by": "t.me/teamkomet",
-    "total_keys": 628,
+    "total_keys": 627,
     "keys": [
         "set-unread-timeout",
         "debug-mode",
@@ -553,7 +553,6 @@
         "pmb-resize-exp",
         "pmb-exp-scroll",
         "pmb-inline",
-        "pending-nav-stack",
         "bots-mute-restriction",
         "messages-side-button",
         "contact-sharing",
@@ -626,7 +625,7 @@
         "global-collapsed-limit",
         "global-expanded-limit",
         "chat-pin-shortcut",
-        "fix-dead-activity",
+        "fix-router-pending-transactions",
         "router-adapter-skip-destroyed-host",
         "donation-botid",
         "new-year-theme-2027",
